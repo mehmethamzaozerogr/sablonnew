@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "imp_mnm62ocd_3u67pa",
+      "createdAt": "2026-04-05T19:41:02.297Z",
+      "mode": "replace",
+      "workbookPath": "C:\\Users\\noxsus\\Downloads\\sablonotomasyon-main\\sablonotomasyon-main\\data\\sources\\SCB-6 Guncel.xlsx",
+      "workbookSignatureBefore": "1775418019361.1355:298228",
+      "workbookSignatureAfter": "1775418062294.7139:298228",
+      "backupPath": "C:\\Users\\noxsus\\Downloads\\sablonotomasyon-main\\sablonotomasyon-main\\data\\.studio\\import-backups\\imp_mnm62ocd_3u67pa.xlsx",
+      "selectedCount": 17,
+      "insertedCount": 0,
+      "replacedCount": 7,
+      "skippedCount": 10,
+      "conflictCount": 17,
+      "templateIds": [
+        "1068",
+        "1079",
+        "1080",
+        "1081",
+        "1082",
+        "1085",
+        "2068"
+      ],
+      "undoneAt": null
+    },
+    {
+      "id": "imp_mnm61r7k_ofra6t",
+      "createdAt": "2026-04-05T19:40:19.362Z",
+      "mode": "merge",
+      "workbookPath": "C:\\Users\\noxsus\\Downloads\\sablonotomasyon-main\\sablonotomasyon-main\\data\\sources\\SCB-6 Guncel.xlsx",
+      "workbookSignatureBefore": "1775238608000:42792",
+      "workbookSignatureAfter": "1775418019361.1355:298228",
+      "backupPath": "C:\\Users\\noxsus\\Downloads\\sablonotomasyon-main\\sablonotomasyon-main\\data\\.studio\\import-backups\\imp_mnm61r7k_ofra6t.xlsx",
+      "selectedCount": 17,
+      "insertedCount": 0,
+      "replacedCount": 17,
+      "skippedCount": 0,
+      "conflictCount": 17,
+      "templateIds": [
+        "1068",
+        "1069",
+        "1070",
+        "1071",
+        "1072",
+        "1073",
+        "1074",
+        "1075",
+        "1076",
+        "1077",
+        "1078",
+        "1079",
+        "1080",
+        "1081",
+        "1082",
+        "1085",
+        "2068"
+      ],
+      "undoneAt": null
+    }
+  ]
+}
